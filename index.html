@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kenaf BD — কেনাফ</title>
+<meta name="description" content="Offline bilingual guide to kenaf (Hibiscus cannabinus) in Bangladesh: source-labelled facts, BJRI varieties, grow and retting guide, field planner, harvest log and quiz.">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<header><div class="wrap">
+<button id="langBtn" type="button">বাংলা</button>
+<h1 id="title">Kenaf BD — কেনাফ</h1><p id="subtitle"></p>
+<nav id="tabs" role="tablist"></nav>
+</div></header>
+<main class="wrap">
+<section id="tab-guide" class="panel"><div id="facts" class="grid"></div></section>
+<section id="tab-varieties" class="panel" hidden>
+<div class="row"><input id="varSearch" type="search"><select id="varCat"></select></div>
+<div id="varieties" class="grid"></div><p id="varEmpty" class="empty" hidden></p></section>
+<section id="tab-grow" class="panel" hidden><div id="grow" class="grid"></div></section>
+<section id="tab-tools" class="panel" hidden>
+<h2 data-i="planTitle"></h2>
+<form id="planForm" novalidate>
+<label><span data-i="area"></span><input id="area" type="number" step="any" value="33"></label>
+<label><span data-i="unit"></span><select id="unit"></select></label>
+<label><span data-i="band"></span><select id="band"></select></label>
+<label><span data-i="seedRate"></span><input id="seedRate" type="number" step="any" value="15"></label>
+<label><span data-i="price"></span><input id="price" type="number" step="any" value="60"></label>
+<button type="submit" data-i="calc"></button><p id="planErr" class="err" role="alert"></p></form>
+<div id="planOut" class="result"></div><p class="note" data-i="planNote"></p>
+<h2 data-i="popTitle"></h2>
+<form id="popForm" novalidate>
+<label><span data-i="rowCm"></span><input id="rowCm" type="number" step="any" value="25"></label>
+<label><span data-i="plantCm"></span><input id="plantCm" type="number" step="any" value="10"></label>
+<button type="submit" data-i="calc"></button><p id="popErr" class="err" role="alert"></p></form>
+<div id="popOut" class="result"></div><p class="note" data-i="popNote"></p>
+<h2 data-i="retTitle"></h2>
+<form id="retForm" novalidate>
+<label><span data-i="bundles"></span><input id="bundles" type="number" step="any" value="100"></label>
+<label><span data-i="temp"></span><input id="temp" type="number" step="any" value="32"></label>
+<button type="submit" data-i="calc"></button><p id="retErr" class="err" role="alert"></p></form>
+<div id="retOut" class="result"></div><p class="note" data-i="retNote"></p></section>
+<section id="tab-log" class="panel" hidden>
+<form id="logForm" novalidate>
+<label><span data-i="date"></span><input id="logDate" type="date"></label>
+<label><span data-i="kind"></span><select id="logKind"></select></label>
+<label><span data-i="kg"></span><input id="logKg" type="number" step="any" value="0"></label>
+<label><span data-i="note"></span><input id="logNote" type="text" maxlength="200"></label>
+<button type="submit" data-i="add"></button><p id="logErr" class="err" role="alert"></p></form>
+<div id="logTotals" class="result"></div>
+<ul id="logList"></ul><p id="logEmpty" class="empty" hidden></p>
+<div class="row"><button id="exportBtn" type="button" data-i="export"></button>
+<label class="file"><span data-i="import"></span><input id="importFile" type="file" accept="application/json"></label>
+<button id="eraseBtn" type="button" data-i="erase"></button></div>
+<p id="logMsg" class="note" role="status"></p></section>
+<section id="tab-quiz" class="panel" hidden>
+<div id="quizBox"></div>
+<div class="row"><button id="quizNext" type="button" data-i="next"></button>
+<button id="quizRestart" type="button" data-i="restart"></button></div>
+<p id="quizScore" class="result" role="status"></p></section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<script src="js/core.js"></script>
+<script src="js/app.js"></script>
+</body></html>
